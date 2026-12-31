@@ -9,7 +9,7 @@
     
       
     
-- 🔭 Currently working on building theme components using Storybook and MUI to enhance design systems.
+- 🔭 Currently working on code level migration for auroradb to cockroachdb, as well as reviewing database layer optimizations
       
     
     
