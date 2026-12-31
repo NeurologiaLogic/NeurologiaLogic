@@ -3,7 +3,7 @@
 <img src="https://komarev.com/ghpvc/?username=neurologialogic&color=orange" alt="GitHub Visitor Count">
 
 ## 🚀 About Me
-- 🍀 I'm a Software Engineer
+- 🍀 I'm a Software Engineer at Wings Corporation
       
     
     
